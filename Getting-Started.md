@@ -1,5 +1,7 @@
 Here are some basic instructions to get your machine started with Jitsi meet!
 
+## Configuring the Virtual Machine to Setup an Environment to Test
+
 1. Setup a virtual server (using whatever platform makes sense; VMWare, VirtualBox, or Hyper-V would all work for this)
 
 2. [Install Ubuntu on the virtual machine](https://ubuntu.com/download/desktop)
@@ -33,3 +35,23 @@ Here are some basic instructions to get your machine started with Jitsi meet!
         * DashboardServer (when running, make sure you use the DashboardServer instance NOT IIS)
         * meet.intulse.com (when running, make sure you use the meet.intulse.com instance NOT IIS)
             * You may have to change to app URL for this project to: http://localhost:54300
+
+## Modifying the Jitsi Meet Code
+
+The Jitsi Meet project uses React so it is easiest to setup your Visual Studio Code environment to recognize and give tooltips related to React.  In order to do this you must:
+
+1. Open Visual Studio Code
+
+2. Open the Jitsi Meet project (File > Open Folder...)
+
+3. Open the Extensions window (View > Extensions)
+
+4. Search for Babel Javascript and install it
+
+5. Click the gear icon next to "TSLint" and click "Disable (Workspace)"
+
+6. In the search bar, search for "@builtin TypeScript and JavaScript Language Features"
+
+7. Disable TypeScript and JavaScript Language Features
+
+8. Restart Visual Studio Code
