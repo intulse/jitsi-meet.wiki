@@ -1,5 +1,18 @@
 Here are some basic instructions to get your machine started with Jitsi meet!
 
+## Learning About Jitsi Meet
+
+There is a lot to know about Jitsi Meet.  I recommend the following resources to help understand the technologies that power Jitsi and how they all work together to make everything run behind the scenes:
+**Understanding How to Peer-to-Peer Functionality Works**
+https://www.youtube.com/watch?v=SAaa8jYdtx4
+
+**WebRTC Crash Course**
+https://www.youtube.com/watch?v=FExZvpVvYxA
+
+**Troubleshooting Jitsi Issues**
+Use the following command in the command line to get JSON about how Jitsi is running:
+curl http://localhost:8888/stats
+
 ## Configuring the Virtual Machine to Setup an Environment to Test
 
 1. Setup a virtual server (using whatever platform makes sense; VMWare, VirtualBox, or Hyper-V would all work for this)
