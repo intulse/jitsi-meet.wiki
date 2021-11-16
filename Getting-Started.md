@@ -3,6 +3,7 @@ Here are some basic instructions to get your machine started with Jitsi meet!
 ## Learning About Jitsi Meet
 
 There is a lot to know about Jitsi Meet.  I recommend the following resources to help understand the technologies that power Jitsi and how they all work together to make everything run behind the scenes:
+
 **Understanding How to Peer-to-Peer Functionality Works**
 https://www.youtube.com/watch?v=SAaa8jYdtx4
 
