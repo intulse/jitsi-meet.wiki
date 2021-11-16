@@ -49,7 +49,7 @@ curl http://localhost:8888/stats
         * meet.intulse.com (when running, make sure you use the meet.intulse.com instance NOT IIS)
             * You may have to change to app URL for this project to: http://localhost:54300
 
-## Modifying the Jitsi Meet Code
+## Setting Up Your Development Environment
 
 The Jitsi Meet project uses React so it is easiest to setup your Visual Studio Code environment to recognize and give tooltips related to React.  In order to do this you must:
 
@@ -68,3 +68,17 @@ The Jitsi Meet project uses React so it is easiest to setup your Visual Studio C
 7. Disable TypeScript and JavaScript Language Features
 
 8. Restart Visual Studio Code
+
+## Deploying Changes
+
+1. Deploy your changes to the Intulse branch
+
+2. Log into the server the Jitsi Meet instance is hosted on
+
+3. Run the following commands
+
+    * git pull (NOTE: This will pop up a commit message screen; just click CTRL + X to save and exit)
+
+    * make
+
+    * sudo ./deploy-local.sh
