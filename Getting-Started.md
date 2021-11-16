@@ -11,6 +11,7 @@ https://www.youtube.com/watch?v=FExZvpVvYxA
 
 **Troubleshooting Jitsi Issues**
 Use the following command in the command line to get JSON about how Jitsi is running:
+
 curl http://localhost:8888/stats
 
 ## Configuring the Virtual Machine to Setup an Environment to Test
