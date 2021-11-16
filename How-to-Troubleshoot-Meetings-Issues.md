@@ -7,5 +7,7 @@ If you are unable to hear another participant, try these steps in the following 
 2. Ask the participant to try muting and unmuting themselves.  This will reset the audio for the participant.
 3. Have the participant refresh the meeting.
 
+### Screen Sharing Issues
+
 If you are unable to see another participant's screen during a screen share (if it is black or all you see are their initials):
 1. Try turning off the screen share, going to Settings > More and changing the desktop sharing frame rate (either go up, or go down slightly, any change will reset the screen sharing settings).  Try sharing your screen again.
