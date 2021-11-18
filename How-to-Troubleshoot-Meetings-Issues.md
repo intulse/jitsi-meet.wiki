@@ -11,3 +11,13 @@ If you are unable to hear another participant, try these steps in the following 
 
 If you are unable to see another participant's screen during a screen share (if it is black or all you see are their initials):
 1. Try turning off the screen share, going to Settings > More and changing the desktop sharing frame rate (either go up, or go down slightly, any change will reset the screen sharing settings).  Try sharing your screen again.
+
+## Development Issues
+
+Oftentimes, when reviewing the Jitsi Meet forums, they will claim that one of the issues being encountered is actually the fault of webrtc, rather than Jitsi Meet itself.  One way to test this is to run a webrtc sample and attempt to recreate the issue there.  If you can recreate the issue there, then you can confirm that webrtc is at fault and not Jitsi Meet.
+
+Note, if you discover that webrtc is at fault, then there is really nothing that can be done about the issue (except for informing the webrtc team about it).  It also means that building our own application will still retain the issue as well (because we would still be using webrtc).
+
+You can find the webrtc samples here:
+
+https://webrtc.github.io/samples/
