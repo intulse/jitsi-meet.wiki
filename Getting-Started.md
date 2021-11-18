@@ -84,3 +84,8 @@ The Jitsi Meet project uses React so it is easiest to setup your Visual Studio C
     * make
 
     * sudo ./deploy-local.sh
+
+## Setting Up A Virtual Mac Machine for Testing
+
+It is important that Intulse Meeting works on a wide variety of devices.  Setting up a Mac virtual machine was very troublesome, because Virtual Box is not built to allow Macs natively.  However, after trying a few different tutorials, I managed to find one that worked well.  Please follow the following tutorial to setup your virtual Mac:
+https://techsprobe.com/install-macos-big-sur-on-virtualbox-on-windows-pc/#Step_Seven_-_Install_macOS_Big_Sur_on_VirtualBox_on_Windows_PC
