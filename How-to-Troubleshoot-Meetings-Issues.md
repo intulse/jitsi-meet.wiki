@@ -1,4 +1,5 @@
 # User Issues
+
 Sometimes when using the Jitsi Meet platform there can be issues.  Many of these issues can be resolved through changing specific configuration settings, but often times they occur in the middle of a meeting, when you don't have time to get a developer to make configuration changes.  When this happens, you may need to try some of the steps below to resolve your issue immediately.
 
 ## Audio Issues
@@ -14,12 +15,17 @@ If you are unable to see another participant's screen during a screen share (if 
 1. Try turning off the screen share, going to Settings > More and changing the desktop sharing frame rate (either go up, or go down slightly, any change will reset the screen sharing settings).  Try sharing your screen again.
 
 ## More General Debugging
+
 You can try to use a different web browser (in my tests, Firefox has been the most reliable). Some versions of some browsers are known to have issues with Jitsi Meet.
 
 # Development Issues
+
 ## Issues After Upgrading Jitsi Meet
+
 Sometimes after upgrading to a new version of Jitsi Meet, old config files can persist and cause issues.  In order to properly fix this, it is best to uninstall and reinstall all Jitsi Meet packages and see if that resolves the issues.
+
 ### Uninstall Jitsi Packages
+
 `sudo apt purge jigasi jitsi-meet jitsi-meet-web-config jitsi-meet-prosody jitsi-meet-turnserver jitsi-meet-web jicofo jitsi-videobridge2`
 
 Sometimes the following packages will fail to uninstall properly:
@@ -52,6 +58,9 @@ https://test.webrtc.org
 If participants cannot see or hear each other, double check the firewall / NAT rules.
 
 ## Log files
+
 /var/log/jitsi/jvb.log
+
 /var/log/jitsi/jicofo.log
+
 /var/log/prosody/prosody.log
