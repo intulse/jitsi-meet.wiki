@@ -19,7 +19,7 @@ You can try to use a different web browser (in my tests, Firefox has been the mo
 # Development Issues
 ## Issues After Upgrading Jitsi Meet
 Sometimes after upgrading to a new version of Jitsi Meet, old config files can persist and cause issues.  In order to properly fix this, it is best to uninstall and reinstall all Jitsi Meet packages and see if that resolves the issues.
-### Uninstall
+### Uninstall Jitsi Packages
 `sudo apt purge jigasi jitsi-meet jitsi-meet-web-config jitsi-meet-prosody jitsi-meet-turnserver jitsi-meet-web jicofo jitsi-videobridge2`
 
 Sometimes the following packages will fail to uninstall properly:
