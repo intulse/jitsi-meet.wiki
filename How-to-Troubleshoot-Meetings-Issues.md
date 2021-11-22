@@ -39,6 +39,22 @@ When this happens, just run the uninstall command a second time and it should be
 
 The reason for the failure is that sometimes the uninstall script is faster than the process that stops the daemons. The second run of the uninstall command fixes this, as by then the jigasi or jitsi-videobridge daemons are already stopped.
 
+Note, when you reinstall the packages you will be prompted to assign SSL certificates.  You can start with a self-signed certificate by assigning the host requested to meet.intul.se and then use the letsencrypt script that will be added to /usr/share/jitsi-meet/scripts.
+
+Additionally, you may in into issues with nginx after reinstalling all of the Jitsi packages.  You can check the status of nginx using:
+
+`sudo systemctl status nginx`
+
+If you do not check the status, you will know if there is an issue with nginx if, when connecting two participants in a meeting, both of them get disconnected from the meeting immediately (you will see the disconnection on the screen and in the developer console logs by pressing F12).
+
+This issue is caused by Jitsi Meet putting the configuration file in the wrong nginx configuration directory.  You can correct this by running the following three commands:
+
+`sudo mv /etc/nginx/modules-enabled/60-jitsi-meet.conf /etc/nginx/modules-available`
+
+`sudo service nginx stop`
+
+`sudo service nginx start`
+
 ## WebRTC
 
 Oftentimes, when reviewing the Jitsi Meet forums, they will claim that one of the issues being encountered is actually the fault of webrtc, rather than Jitsi Meet itself.  One way to test this is to run a webrtc sample and attempt to recreate the issue there.  If you can recreate the issue there, then you can confirm that webrtc is at fault and not Jitsi Meet.
