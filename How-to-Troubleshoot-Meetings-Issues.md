@@ -24,6 +24,10 @@ You can try to use a different web browser (in my tests, Firefox has been the mo
 
 Sometimes after upgrading to a new version of Jitsi Meet, old config files can persist and cause issues.  In order to properly fix this, it is best to uninstall and reinstall all Jitsi Meet packages and see if that resolves the issues.
 
+## Building Issues
+
+When trying to run the "make" command, sometimes you will see logging issues or other errors.  This usually means you need to run npm install.  If you are running into issues running npm install, try deleting the package-lock.json file (it will be recreated automatically when you run make).
+
 ### Video Quality Issues
 
 Sometimes when Jitsi makes changes to the codebase it creates video quality issues.  These issues most often appear in the video streams, but it can also cause issues with screen sharing.  The first step to troubleshoot these issues is to see if there are any error in the browser console logs.  If there are, then search the Jitsi Meet forums and see how others have resolved those particular errors.  If no one else has shared about this issue, ask it in the Jitsi Meet forums (I have found that the forums are fairly responsive if you include the specific errors you are encountering).  If there are no errors in the console logs, then you may have to disable simulcast (set disableSimulcast setting in the config.js file to true) and disable layer suspension (set enableLayerSuspension setting in the config.js file to false).
