@@ -4,15 +4,15 @@ The Intulse Meetings project is built off the open source project Jitsi-Meet.  T
 ## Logging into the Server
 1. Open a command prompt
 2. Use the following command to attempt a log in:
-    1. ssh intulseadmin@meet.intul.se
+    1. _ssh intulseadmin@meet.intul.se_
 3. You will now be prompted for a password.  Type in the password to access the server (you can get the password from Adam or Darren).
 
 ## Get the Latest Intulse Meetings Changes
 When you make changes to the Intulse Meetings project, you should be developing changes in their own feature branches and then create pull requests to merge those changes into the Intulse branch (which functions as master for this project).  Once you have your local change pushed to the Intulse branch you should be able to log into the server (see the above instructions), open a command prompt, and us the following commands to pull the latest changes into production and deploy those changes to the server:
-1. Git pull
+1. _Git pull_
     1. NOTE: This will pop up a commit message screen; just click CTRL + X to save and exit
-2. Make
-3. sudo ./deploy-local.sh
+2. _Make_
+3. _sudo ./deploy-local.sh_
 
 ## Important Folders
 On the production server there are two important folders:
@@ -23,9 +23,9 @@ You can use the cd command to access either of these folders (for example, _cd /
 
 ## Update Jitsi Components
 You can update the Jitsi components on the server by running the following commands:
-1. sudo apt-get update && sudo apt-get upgrade
+1. _sudo apt-get update && sudo apt-get upgrade_
     1. This gets the latest Jitsi components packages and upgrades them to use the latest ones available
-2. service nginx restart && service jitsi-videobridge2 restart && service prosody restart && service jicofo restart
+2. _service nginx restart && service jitsi-videobridge2 restart && service prosody restart && service jicofo restart_
     1. This restarts all of the Jitsi services
 
 ## Monitor Logs
@@ -33,6 +33,7 @@ There are three important logs on the Jitsi server that are important to monitor
 
 ### Video Bridge
 The video bridge code can be found in Jitsi's Github:
+
 https://github.com/jitsi/jitsi-videobridge
 
 The readme on that page describes the video bridge as:
@@ -41,7 +42,7 @@ The readme on that page describes the video bridge as:
 
 You can monitor the logs for the video bridge using the following command:
 
-tail -F /var/log/jitsi/jvb.log
+_tail -F /var/log/jitsi/jvb.log_
 
 ### Jicofo
 Jicofo stands for JItsi COnference FOcus.  Essentially, this is the component that handles making sure each user's screen is properly focused on the appropriate candidate.  You can find more details and the source code here:
@@ -50,7 +51,7 @@ https://github.com/jitsi/jicofo
 
 You can monitor the jicofo logs using the following command:
 
-tail -F /var/log/jitsi/jicofo.log
+_tail -F /var/log/jitsi/jicofo.log_
 
 ### Prosody
 Prosody is an XMPP server (if you don't know what XMPP is, feel free to read this: https://getstream.io/blog/xmpp-extensible-messaging-presence-protocol/).  The Jitsi team explains the importance of this component [here](https://community.jitsi.org/t/what-is-the-exact-role-of-prosody-as-xmpp-server-and-jicofo/43934/2).  In summary:
@@ -58,7 +59,7 @@ Prosody is an XMPP server (if you don't know what XMPP is, feel free to read thi
 
 You can monitor the Prosody logs using the following command:
 
-tail -F /var/log/prosody/prosody.log
+_tail -F /var/log/prosody/prosody.log_
 
 ### NGINX
 [The NGINX website](https://www.nginx.com/resources/glossary/nginx/#:~:text=NGINX%20is%20open%20source%20software,for%20maximum%20performance%20and%20stability.) does a good job of explaining what this component does:
@@ -66,4 +67,4 @@ tail -F /var/log/prosody/prosody.log
 
 You can monitor the NGINX logs using the following command:
 
-tail -F /var/log/nginx/error.log
+_tail -F /var/log/nginx/error.log_
