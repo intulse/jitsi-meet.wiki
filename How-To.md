@@ -11,7 +11,9 @@ https://github.com/jitsi/jitsi-meet/releases
 
 3. Run the following commands
 
-    * git pull (NOTE: This will pop up a commit message screen; just click CTRL + X to save and exit)
+    * git pull
+
+        * (NOTE: This will pop up a commit message screen; just click CTRL + X to save and exit)
 
     * make
 
