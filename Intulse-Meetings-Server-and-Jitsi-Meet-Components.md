@@ -40,13 +40,16 @@ The readme on that page describes the video bridge as:
 > Jitsi Videobridge is an XMPP server component that allows for multiuser video communication. Unlike the expensive dedicated hardware videobridges, Jitsi Videobridge does not mix the video channels into a composite video stream, but only relays the received video channels to all call participants. Therefore, while it does need to run on a server with good network bandwidth, CPU horsepower is not that critical for performance.
 
 You can monitor the logs for the video bridge using the following command:
+
 tail -F /var/log/jitsi/jvb.log
 
 ### Jicofo
 Jicofo stands for JItsi COnference FOcus.  Essentially, this is the component that handles making sure each user's screen is properly focused on the appropriate candidate.  You can find more details and the source code here:
+
 https://github.com/jitsi/jicofo
 
 You can monitor the jicofo logs using the following command:
+
 tail -F /var/log/jitsi/jicofo.log
 
 ### Prosody
@@ -54,6 +57,7 @@ Prosody is an XMPP server (if you don't know what XMPP is, feel free to read thi
 > all components connect to it so they can communicate using xmpp protocol, this includes web, jicofo, jvb and the rest of the components. Jicofo is the first to enter a room and orcestrates the conference, sending invites, opening channels on the videobridge and such.
 
 You can monitor the Prosody logs using the following command:
+
 tail -F /var/log/prosody/prosody.log
 
 ### NGINX
@@ -61,4 +65,5 @@ tail -F /var/log/prosody/prosody.log
 > NGINX is open source software for web serving, reverse proxying, caching, load balancing, media streaming, and more. It started out as a web server designed for maximum performance and stability.
 
 You can monitor the NGINX logs using the following command:
+
 tail -F /var/log/nginx/error.log
