@@ -11,15 +11,16 @@ https://github.com/jitsi/jitsi-meet/releases
 
 3. Run the following commands
 
-    * git pull
+    * _git pull_
 
         * (NOTE: This will pop up a commit message screen; just click CTRL + X to save and exit)
 
-    * make
+    * _make_
 
-    * sudo ./deploy-local.sh
+    * _sudo ./deploy-local.sh_
 
 ## Set Up A Virtual Mac Machine for Testing
 
 It is important that Intulse Meeting works on a wide variety of devices.  Setting up a Mac virtual machine was very troublesome, because Virtual Box is not built to allow Macs natively.  However, after trying a few different tutorials, I managed to find one that worked well.  Please follow the following tutorial to setup your virtual Mac.  Also note, once you complete this tutorial, you will then need to upgrade the machine to the latest Mac OS using the Mac software update feature on the machine itself:
+
 https://techsprobe.com/install-macos-big-sur-on-virtualbox-on-windows-pc/#Step_Seven_-_Install_macOS_Big_Sur_on_VirtualBox_on_Windows_PC
