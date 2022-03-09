@@ -5,12 +5,15 @@ Here are some basic instructions to get your machine started with Jitsi meet!
 There is a lot to know about Jitsi Meet.  I recommend the following resources to help understand the technologies that power Jitsi and how they all work together to make everything run behind the scenes:
 
 **Understanding How to Peer-to-Peer Functionality Works**
+
 https://www.youtube.com/watch?v=SAaa8jYdtx4
 
 **WebRTC Crash Course**
+
 https://www.youtube.com/watch?v=FExZvpVvYxA
 
 **Troubleshooting Jitsi Issues**
+
 Use the following command in the command line to get JSON about how Jitsi is running:
 
 curl http://localhost:8888/stats
@@ -40,6 +43,7 @@ curl http://localhost:8888/stats
 8. Open Firefox and make sure the domain you set up in step 3 now shows the homepage for Intulse Meetings
 
 9. Modify the "hosts" file on your host machine (the one you are using to access the virtual machine).  You can find this file at "C:\Windows\System32\drivers\etc".  Once you open the file in a text editor, add the virtual machine IP address and the domain name that you specified in step 3 to the list.  You can find the IP address on the virtual machine using:
+
 `ip a`
 
 10. Pull the latest code down on your host machine and run the following:
