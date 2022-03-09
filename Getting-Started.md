@@ -16,7 +16,7 @@ https://www.youtube.com/watch?v=FExZvpVvYxA
 
 Use the following command in the command line to get JSON about how Jitsi is running:
 
-curl http://localhost:8888/stats
+_curl http://localhost:8888/stats_
 
 ## Configuring the Virtual Machine to Setup an Environment to Test
 
