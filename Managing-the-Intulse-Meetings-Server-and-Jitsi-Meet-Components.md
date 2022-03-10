@@ -9,10 +9,11 @@ The Intulse Meetings project is built off the open source project Jitsi-Meet.  T
 
 ## Get the Latest Intulse Meetings Changes
 When you make changes to the Intulse Meetings project, you should be developing changes in their own feature branches and then create pull requests to merge those changes into the Intulse branch (which functions as master for this project).  Once you have your local change pushed to the Intulse branch you should be able to log into the server (see the above instructions), open a command prompt, and us the following commands to pull the latest changes into production and deploy those changes to the server:
-1. _git pull_
+1. _cd /home/intulseadmin/intulse-jitsi-meet_
+2. _git pull_
     1. NOTE: This will pop up a commit message screen; just click CTRL + X to save and exit
-2. _make_
-3. _sudo ./deploy-local.sh_
+3. _make_
+4. _sudo ./deploy-local.sh_
 
 ## Important Folders
 On the production server there are two important folders:
