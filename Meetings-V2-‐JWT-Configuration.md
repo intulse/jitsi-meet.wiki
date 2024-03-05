@@ -18,6 +18,11 @@ Under VirtualHost that points to "{jitis-domain}"
 * Change app_id: user_id, => this will be the "iss" property in the jwt
 * Change app_secret: user_secret => encrypted/used to sign the jwt, will point to a private key file.
 
+**After updating any of the plugins restart the Jitsi services**
+```
+sudo systemctl restart prosody.service jicofo.service jitsi-videobridge2.service
+```
+
 ### Token Example
 ```
 HEADER: {
