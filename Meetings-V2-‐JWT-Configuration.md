@@ -14,9 +14,9 @@ sudo vim etc/prosody/conf.avail/{jitsi-domain}.cfg.lua
 ```
 _* I personally like using vim however you can also ssh via vscode, but you need read/write permissions to save any changes._
 	
-Under VirtualHost that points to "{jitis-domain}"\
-Change app_id: user_id, => this will be the "iss" property in the jwt\
-Change app_secret: user_secret => encrypted/used to sign the jwt, will point to a private key file.
+Under VirtualHost that points to "{jitis-domain}"
+* Change app_id: user_id, => this will be the "iss" property in the jwt
+* Change app_secret: user_secret => encrypted/used to sign the jwt, will point to a private key file.
 
 ### Token Example
 ```
@@ -36,7 +36,21 @@ PAYLOAD: {
       "security_bypass": false,
       "lobby": false,
       "password": ""           // an empty string unsets password security
-    }
+    },
+    "features": {              // These features are optional. They can be set to "true" or "false"			
+       "branding",
+       "calendar",
+       "flip",
+       "inbound-call",
+       "livestreaming",
+       "moderation", 
+       "outbound-call",
+       "recording",
+       "screen-sharing",
+       "sip-inbound-call",
+       "sip-outbound-call",
+       "transcription"
+     }
   },
   "aud": "jitsi",
   "iss": "",
