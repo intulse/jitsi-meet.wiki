@@ -1,4 +1,4 @@
-# Using JWT for authentication in prosody and jicofo config
+# Using JWT for authentication in Prosody
 
 ## Install jitsi-meet-tokens
 Install the jitsi-meet-tokens package
@@ -7,7 +7,7 @@ sudo apt-get update
 sudo apt install jitsi-meet-tokens
 "jitsi-meet-tokens/stable,now 1.0.7658-1 all [installed]"
 ```                                                   		
-## Update Prosody and Jicofo Config		
+## Update Prosody Config		
 Open the Prosody configuration file
 ``` 
 sudo vim etc/prosody/conf.avail/{jitsi-domain}.cfg.lua	
