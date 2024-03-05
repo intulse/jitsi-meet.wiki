@@ -21,7 +21,7 @@ Change app_secret: user_secret => encrypted/used to sign the jwt, will point to 
 ### Token Example
 ```
 HEADER: {
-  "alg": "", // indicates type of encryption for jwt
+  "alg": "",                   // indicates type of encryption for jwt
   "typ": "JWT"
 },
 PAYLOAD: {
@@ -35,15 +35,15 @@ PAYLOAD: {
     "room": {
       "security_bypass": false,
       "lobby": false,
-      "password": "" // an empty string unsets password security
+      "password": ""           // an empty string unsets password security
     }
   },
   "aud": "jitsi",
   "iss": "",
   "sub": "{jitsi-domain}",
   "room": "",
-  "iat": 0, // date token was created in milliseconds
-  "nbf": 0, // date after which the token is valid, in milliseconds
-  "exp": 0 // date the token expires, in milliseconds
+  "iat": 0,                   // date token was created in milliseconds
+  "nbf": 0,                   // date after which the token is valid, in milliseconds
+  "exp": 0                    // date the token expires, in milliseconds
 } 
 ```
