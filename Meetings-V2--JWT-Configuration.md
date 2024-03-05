@@ -43,18 +43,18 @@ PAYLOAD: {
       "password": ""           // an empty string unsets password security
     },
     "features": {              // These features are optional. They can be set to "true" or "false"			
-       "branding",
-       "calendar",
-       "flip",
-       "inbound-call",
-       "livestreaming",
-       "moderation", 
-       "outbound-call",
-       "recording",
-       "screen-sharing",
-       "sip-inbound-call",
-       "sip-outbound-call",
-       "transcription"
+       "branding": "",
+       "calendar": "",
+       "flip": "",
+       "inbound-call": "",
+       "livestreaming": "",
+       "moderation": "", 
+       "outbound-call": "",
+       "recording": "",
+       "screen-sharing": "",
+       "sip-inbound-call": "",
+       "sip-outbound-call": "",
+       "transcription": ""
      }
   },
   "aud": "jitsi",
