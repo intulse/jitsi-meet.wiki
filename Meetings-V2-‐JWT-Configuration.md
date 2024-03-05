@@ -10,7 +10,7 @@ sudo apt install jitsi-meet-tokens
 		
 Open the Prosody configuration file
 ``` 
-vim etc/prosody/conf.avail/{jitsi-domain}.cfg.lua	
+sudo vim etc/prosody/conf.avail/{jitsi-domain}.cfg.lua	
 ```
 _* I personally like using vim however you can also ssh via vscode, but you need read/write permissions to save any changes._
 	
