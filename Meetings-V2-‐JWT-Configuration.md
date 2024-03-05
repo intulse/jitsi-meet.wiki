@@ -42,7 +42,7 @@ PAYLOAD: {
   "iss": "",
   "sub": "{jitsi-domain}",
   "room": "",
-  "iat": 0,                   // date token was created in milliseconds
+  "iat": 0,                   // date token was created, in milliseconds
   "nbf": 0,                   // date after which the token is valid, in milliseconds
   "exp": 0                    // date the token expires, in milliseconds
 } 
