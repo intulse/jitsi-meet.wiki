@@ -1,0 +1,20 @@
+# Using JWT for authentication in prosody and jicofo config
+
+### Install jitsi-meet-tokens
+Install the jitsi-meet-tokens package
+```
+sudo apt-get update
+sudo apt install jitsi-meet-tokens
+"jitsi-meet-tokens/stable,now 1.0.7658-1 all [installed]"
+```                                                   		
+		
+Open the Prosody configuration file
+``` 
+vim etc/prosody/conf.avail/{jitsi-domain}.cfg.lua	
+```
+_* I personally like using vim however you can also ssh via vscode, but you need read/write permissions to save any changes._
+	
+Under VirtualHost that points to "{jitis-domain}"\
+Change app_id: user_id, => this will be the "iss" property in the jwt\
+Change app_secret: user_secret => encrypted/used to sign the jwt, will point to a private key file.
+	
