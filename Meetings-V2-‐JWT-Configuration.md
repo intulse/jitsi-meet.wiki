@@ -17,4 +17,3 @@ _* I personally like using vim however you can also ssh via vscode, but you need
 Under VirtualHost that points to "{jitis-domain}"\
 Change app_id: user_id, => this will be the "iss" property in the jwt\
 Change app_secret: user_secret => encrypted/used to sign the jwt, will point to a private key file.
-	
