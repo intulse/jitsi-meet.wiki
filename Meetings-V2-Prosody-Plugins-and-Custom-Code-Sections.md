@@ -1,4 +1,9 @@
 # Prosody Plugins
+**After updating any of the plugins restart the Jitsi services**
+```
+sudo systemctl restart prosody.service jicofo.service jitsi-videobridge2.service
+```
+
 ## Using Token affiliation by Emrahcom
 https://github.com/jitsi-contrib/prosody-plugins/tree/main/token_affiliation
 
@@ -6,9 +11,6 @@ Disable auto-ownership on Jicofo and let the module set the affiliations accordi
 ```
 hocon -f /etc/jitsi/jicofo/jicofo.conf \ set jicofo.conference.enable-auto-owner false 
 ```
-
-using mod_token_affiliation.lua by emrahcom 
-modifying jicofo to not automatically set the moderator for a meeting 
  
 add  prosody plugin into "/usr/share/jitsi-meet/prosody-plugins"
 ```
@@ -21,12 +23,36 @@ Then open the prosody configuration file
 sudo vim /etc/prosody/conf.d/meet.{domain}.cfg.lua
 ```
 
-Component that points to "conference.meet.{domain}.com"
+Find Component that points to "conference.meet.{domain}.com"
 * add `"token_affiliation"` to the modules_enabled object
 * add `"token_verification"` to the modules_enabled object
 
-VirtualHost that points to "{jitsi-domain}" 
+Find VirtualHost that points to "{jitsi-domain}" 
 * add `"muc_lobby_rooms"` to the modules_enabled object
+
+## Using Token Security Ondemand by Emrahcom
+https://github.com/jitsi-contrib/prosody-plugins/tree/main/token_security_ondemand
+
+This module depends on the persistant_lobby and muc_lobby_rooms
+open the prosody configuration file
+```
+sudo vim /etc/prosody/conf.d/meet.{domain}.cfg.lua
+```
+Find VirtualHost that points to "{jitsi-domain}
+* add `"persistent_lobby"` to the modules_enabled object
+* add `"muc_lobby_rooms"` to the modules_enabled object
+
+Copy the script to the Prosody plugins folder:
+```
+cd /usr/share/jitsi-meet/prosody-plugins/
+wget -O mod_token_security_ondemand.lua https://raw.githubusercontent.com/jitsi-contrib/prosody-plugins/main/token_security_ondemand/mod_token_security_ondemand.lua
+```
+Find Component that points to "conference.{jitsi-domain}.com"
+* add `"token_security_ondemand"` to the modules_enabled object
+
+***
+
+***
 
 # Custom Code Sections
 ## Bypass Lobby based on JWT
@@ -52,3 +78,4 @@ https://community.jitsi.org/t/lobby-jwt-issue-with-moderator-rejoining-the-meeti
         end
         -- end gkleinereva addition
 ```
+***
