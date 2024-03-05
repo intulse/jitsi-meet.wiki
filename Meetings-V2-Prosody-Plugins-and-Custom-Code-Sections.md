@@ -1,6 +1,6 @@
 # Prosody Plugins
 ## Using Token affiliation by Emrahcom
-_https://github.com/jitsi-contrib/prosody-plugins/tree/main/token_affiliation_
+https://github.com/jitsi-contrib/prosody-plugins/tree/main/token_affiliation
 
 Disable auto-ownership on Jicofo and let the module set the affiliations according to the token content.
 ```
@@ -28,7 +28,15 @@ Component that points to "conference.meet.{domain}.com"
 VirtualHost that points to "{jitsi-domain}" 
 * add `"muc_lobby_rooms"` to the modules_enabled object
 
-added a section of code to bypass affiliates in the mod_muc_lobby_rooms:394   
+# Custom Code Sections
+## Bypass Lobby based on JWT
+Open mod_muc_lobby_rooms plugin in the prosody-plugins folder
+```
+sudo vim /usr/share/jitsi-meet/prosody-plugins/mod_muc_lobby_rooms.lua
+```
+This section of code was added to line 394 and was contributed by a member of Jitsi community.
+https://community.jitsi.org/t/lobby-jwt-issue-with-moderator-rejoining-the-meeting/84774/8   
+
 "Gkleinereva, post:8, topic:84774"
 ```
 -- begin gkleinereva addition
