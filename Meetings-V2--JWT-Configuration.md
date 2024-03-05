@@ -5,8 +5,9 @@ Install the jitsi-meet-tokens package
 ```
 sudo apt-get update
 sudo apt install jitsi-meet-tokens
+``` 
 "jitsi-meet-tokens/stable,now 1.0.7658-1 all [installed]"
-```                                                   		
+                                                  		
 ## Update Prosody Config		
 Open the Prosody configuration file
 ``` 
