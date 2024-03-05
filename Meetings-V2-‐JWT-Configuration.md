@@ -20,6 +20,10 @@ Change app_secret: user_secret => encrypted/used to sign the jwt, will point to 
 
 ### Token Example
 ```
+HEADER: {
+  "alg": "", // indicates type of encryption for jwt
+  "typ": "JWT"
+},
 PAYLOAD: {
   "context": {
     "user": {
@@ -38,6 +42,8 @@ PAYLOAD: {
   "iss": "",
   "sub": "{jitsi-domain}",
   "room": "",
-  "exp": 0
+  "iat": 0, // date token was created in milliseconds
+  "nbf": 0, // date after which the token is valid, in milliseconds
+  "exp": 0 // date the token expires, in milliseconds
 } 
 ```
