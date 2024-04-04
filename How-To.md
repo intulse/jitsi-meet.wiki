@@ -24,3 +24,12 @@ https://github.com/jitsi/jitsi-meet/releases
 It is important that Intulse Meeting works on a wide variety of devices.  Setting up a Mac virtual machine was very troublesome, because Virtual Box is not built to allow Macs natively.  However, after trying a few different tutorials, I managed to find one that worked well.  Please follow the following tutorial to setup your virtual Mac.  Also note, once you complete this tutorial, you will then need to upgrade the machine to the latest Mac OS using the Mac software update feature on the machine itself:
 
 https://techsprobe.com/install-macos-big-sur-on-virtualbox-on-windows-pc/#Step_Seven_-_Install_macOS_Big_Sur_on_VirtualBox_on_Windows_PC
+
+## Deploying Updates to Config.js
+
+Making changes to the config.js in the Jitsi Meet repo gives gives us access to git history on that file. After changes are pushed to the repo apply the changes with this script:
+```
+git fetch && git pull
+cp ~/jitsi-meet/config.js /etc/jitsi/meet/<jitsi-domain>-config.js
+systemctl restart jitsi-videobridge2.service prosody.service
+```
