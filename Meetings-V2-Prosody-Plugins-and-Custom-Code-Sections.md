@@ -30,10 +30,10 @@ Find Component that points to "conference.meet.{domain}.com"
 Find VirtualHost that points to "{jitsi-domain}" 
 * add `"muc_lobby_rooms"` to the modules_enabled object
 
-## Using Token Security Ondemand by Emrahcom
-https://github.com/jitsi-contrib/prosody-plugins/tree/main/token_security_ondemand
 
-This module depends on the persistant_lobby and muc_lobby_rooms
+## Using Intulse Plugins 
+
+These module depends on the persistant_lobby and muc_lobby_rooms
 open the prosody configuration file
 ```
 sudo vim /etc/prosody/conf.d/meet.{domain}.cfg.lua
@@ -43,12 +43,16 @@ Find VirtualHost that points to "{jitsi-domain}
 * add `"muc_lobby_rooms"` to the modules_enabled object
 
 Copy the script to the Prosody plugins folder:
+
+* These files are available in the Intulse fork of Jitsi Meet "jitsi-meet/resources/prosody-plugins".
+The deploy script should copy these files into the "/usr/share/jitsi-meet/prosody-plugins". If the reference fails, use these scripts to add them to the correct folder.
 ```
-cd /usr/share/jitsi-meet/prosody-plugins/
-wget -O mod_token_security_ondemand.lua https://raw.githubusercontent.com/jitsi-contrib/prosody-plugins/main/token_security_ondemand/mod_token_security_ondemand.lua
+cp ~/jitsi-meet/resources/prosody-plugins/mod_intulse_owner_join.lua /usr/share/jitsi-meet/prosody-plugins/.
+cp ~/jitsi-meet/resources/prosody-plugins/mod_muc_intulse_mem_join.lua /usr/share/jitsi-meet/prosody-plugins/.
 ```
 Find Component that points to "conference.{jitsi-domain}.com"
-* add `"token_security_ondemand"` to the modules_enabled object
+* add `"intulse_owner_join"` to the modules_enabled object
+* add `"muc_intulse_mem_join"` to the modules_enabled object
 
 ***
 
