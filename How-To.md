@@ -29,9 +29,9 @@ https://techsprobe.com/install-macos-big-sur-on-virtualbox-on-windows-pc/#Step_S
 
 Making changes to the config.js in the Jitsi Meet repo gives gives us access to git history on that file. After changes are pushed to the repo apply the changes with this script:
 ```
-git fetch && git pull
-cp ~/jitsi-meet/config.js /etc/jitsi/meet/<jitsi-domain>-config.js
-systemctl restart jitsi-videobridge2.service prosody.service
+git fetch && git pull;
+cp ~/jitsi-meet/config.js /etc/jitsi/meet/<jitsi-domain>-config.js;
+systemctl restart jitsi-videobridge2.service prosody.service;
 ```
 
 ## Config Mobile in Browser access
