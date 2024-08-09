@@ -40,3 +40,7 @@ There are two settings that currently (04/2024) control access to Jitsi meetings
 > To change this value on the server: `cd /usr/share/jitsi-meet`, open `interface_config.js`. The change is applied once you save the file.
 * _Disable the "download the mobile app" overlay in **config.js**_: set `deeplinking.disable = true`. 
 > To change this value after deployment, it is best to add `deeplinking: { disabled: true },` to the `configOverwrite` object in the JitsiMeetOptions passed to the JitsiMeetExternalAPI. This can be found in `meeting.component.ts` in the most recent version of IntulseMeetings angular project.
+
+## How to redirect from meet.intul.se  to meet.intulse.com
+Place this in the /usr/share/jitsi-meet/index.html
+<script>if (window.self === window.top) { window.location = "https://meet.intulse.com" }</script>
