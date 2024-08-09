@@ -68,7 +68,5 @@ PAYLOAD: {
 } 
 ```
 
-# How to redirect from meet.intul.se  to meet.intulse.com
-Place this in the /usr/share/jitsi-meet/index.html
-<script>if (window.self === window.top) { window.location = "https://meet.intulse.com" }</script>
+
  
