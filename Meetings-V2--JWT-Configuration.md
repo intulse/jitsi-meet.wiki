@@ -67,3 +67,8 @@ PAYLOAD: {
   "exp": 0                    // date the token expires, in milliseconds
 } 
 ```
+
+# How to redirect from meet.intul.se  to meet.intulse.com
+Place this in the /usr/share/jitsi-meet/index.html
+<script>if (window.self === window.top) { window.location = "https://meet.intulse.com" }</script>
+ 
