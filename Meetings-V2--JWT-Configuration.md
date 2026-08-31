@@ -3,6 +3,7 @@
 ## Install jitsi-meet-tokens
 Install the jitsi-meet-tokens package
 ```
+_comes with the latest branch of jitsi now_
 sudo apt-get update
 sudo apt install jitsi-meet-tokens
 ``` 
